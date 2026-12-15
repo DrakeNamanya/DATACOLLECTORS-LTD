@@ -338,6 +338,39 @@ footer .fl{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-betwe
 .appcard .ad code{font:400 13px/1.4 'JetBrains Mono',monospace;color:var(--yellow);overflow-wrap:anywhere}
 .appcard .ad small{color:#c3cde6;font-size:14px}
 @media(max-width:820px){.appcard{grid-template-columns:minmax(0,1fr)}}
+
+.sl{margin-top:56px;font:400 11px/1 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--royal);display:flex;align-items:center;gap:14px}
+.sl::after{content:"";flex:1;height:1px;background:var(--hair)}
+.appgrid{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.appgrid .appcard{margin-top:0;grid-template-columns:minmax(0,1fr)}
+.appgrid .appcard .ad{flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px;padding:22px clamp(24px,3vw,36px)}
+.appgrid .appcard .ad .pb{height:48px;flex:1 1 200px}
+.appgrid .appcard .ad small{flex-basis:100%}
+.appgrid .appcard .ad small b{color:var(--yellow);font-weight:600}
+.sites{margin-top:20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.site{display:block;text-decoration:none;color:inherit;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px #e3e8f2;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.site:hover{transform:translateY(-6px);box-shadow:0 26px 44px -24px rgba(2,11,59,.45),0 0 0 1px #d3dbec}
+.bw{padding:14px 14px 0;background:#eef2fa}
+.bar{display:flex;align-items:center;gap:6px;background:#fff;border-radius:10px 10px 0 0;padding:9px 12px;border-bottom:1px solid #e3e8f2}
+.bar i{width:8px;height:8px;border-radius:50%;background:#cfd8ea}
+.bar i:first-child{background:var(--yellow)}
+.bar span{margin-left:8px;font:400 11px/1 'JetBrains Mono',monospace;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shot{height:150px;display:grid;place-items:center;position:relative;overflow:hidden}
+.shot b{font:400 30px/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;position:relative;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.site:hover .shot b{transform:scale(1.06)}
+.shot::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 18px,rgba(255,255,255,.06) 18px 19px)}
+.s1{background:var(--royal);color:#fff}
+.s2{background:var(--yellow);color:var(--oxford)}
+.s2::before{background:repeating-linear-gradient(135deg,transparent 0 18px,rgba(2,11,59,.06) 18px 19px)}
+.s3{background:var(--oxford);color:#fff}
+.s3 b{color:var(--yellow)}
+.si{padding:20px 22px 24px}
+.si h4{font:400 22px/1.05 Anton,Impact,sans-serif;text-transform:uppercase;overflow-wrap:anywhere}
+.si p{margin-top:8px;font-size:15px;line-height:1.5;color:#3c4459}
+.go{display:inline-block;margin-top:14px;font:600 14px/1 Archivo,system-ui,sans-serif;color:var(--royal);background:linear-gradient(var(--yellow),var(--yellow)) 0 100%/0 35% no-repeat;transition:background-size .35s}
+.site:hover .go{background-size:100% 35%}
+@media(max-width:900px){.appgrid,.sites{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:601px) and (max-width:900px){.sites{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* ---------- motion layer ---------- */
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 .hdr{transition:transform .35s cubic-bezier(.2,.7,.2,1),height .25s,box-shadow .25s,background .25s}
@@ -398,7 +431,7 @@ footer .fl{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-betwe
 
 <header class="hdr" id="hdr">
   <a class="brand" href="#top" aria-label="Data Collectors Ltd, home"><img src="data:image/webp;base64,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" alt="Data Collectors" width="95" height="46"></a>
-  <nav aria-label="Main"><div class="dd" id="dd"><button type="button" aria-expanded="false" aria-haspopup="true" id="ddb">What we build <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="menu" role="menu" id="ddm"><a href="#services" data-card="0" role="menuitem"><i><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></i><span><b>Mobile apps</b><small>Android apps on Google Play</small></span></a><a href="#services" data-card="1" role="menuitem"><i><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="15" rx="2"/><path d="M2 8h20"/></svg></i><span><b>Web apps and websites</b><small>Sites, shops and portals</small></span></a><a href="#services" data-card="2" role="menuitem"><i><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/></svg></i><span><b>Business systems</b><small>Schools, fuel, restaurants, mills</small></span></a><a href="#services" data-card="3" role="menuitem"><i><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5H3zM5 9v9M10 9v9M14 9v9M19 9v9M3 21h18"/></svg></i><span><b>SACCO and microfinance</b><small>Members, savings and loans</small></span></a><a href="#services" data-card="4" role="menuitem"><i><svg viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 15l4-5 3 3 5-6"/></svg></i><span><b>Data and MEL systems</b><small>Surveys, MEL MIS, Power BI</small></span></a></div></div><a href="#industries">Industries</a><a href="#apps">Apps</a><a href="#how">How we work</a><a href="#data">Data services</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><div class="dd" id="dd"><button type="button" aria-expanded="false" aria-haspopup="true" id="ddb">What we build <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="menu" role="menu" id="ddm"><a href="#services" data-card="0" role="menuitem"><i><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></i><span><b>Mobile apps</b><small>Android apps on Google Play</small></span></a><a href="#services" data-card="1" role="menuitem"><i><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="15" rx="2"/><path d="M2 8h20"/></svg></i><span><b>Web apps and websites</b><small>Sites, shops and portals</small></span></a><a href="#services" data-card="2" role="menuitem"><i><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/></svg></i><span><b>Business systems</b><small>Schools, fuel, restaurants, mills</small></span></a><a href="#services" data-card="3" role="menuitem"><i><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5H3zM5 9v9M10 9v9M14 9v9M19 9v9M3 21h18"/></svg></i><span><b>SACCO and microfinance</b><small>Members, savings and loans</small></span></a><a href="#services" data-card="4" role="menuitem"><i><svg viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 15l4-5 3 3 5-6"/></svg></i><span><b>Data and MEL systems</b><small>Surveys, MEL MIS, Power BI</small></span></a></div></div><a href="#industries">Industries</a><a href="#apps">Our work</a><a href="#how">How we work</a><a href="#data">Data services</a><a href="#contact">Contact</a></nav>
   <a class="pb f" href="#contact">Get a quote</a>
 </header>
 
@@ -520,22 +553,46 @@ footer .fl{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-betwe
 
 <section class="sec apps" id="apps">
   <div class="wrap">
-    <div class="kick" data-rv>Our apps</div>
-    <h2 class="h2" data-rv style="--d:80ms"><span>Built by us.</span><span>Used in the field.</span></h2>
-    <p class="sub" data-rv style="--d:160ms">Download our Android apps directly. More are on the way.</p>
-    <div class="appcard" data-rv style="--d:220ms">
-      <div class="ai">
-        <div class="top"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9M3 9h18M3 9v11h18V9M9 20v-6h6v6"/></svg></div><div><h3>Saye Katale</h3><div class="ver">Version 2.0.0 · Android</div></div></div>
-        <p>Agricultural marketplace connecting farmers and buyers across Uganda. Browse products, compare prices and connect directly with sellers.</p>
-        <div class="tags"><span>Agriculture</span><span>Marketplace</span><span>Android</span></div>
-        <div class="astats"><div><b id="dlc">--</b><small>Downloads</small></div><div><b>56.6 MB</b><small>Size</small></div><div><b>v2.0.0</b><small>Latest</small></div></div>
-      </div>
-      <div class="ad">
-        <a class="pb y" href="/download" id="dlbtn">Download APK</a>
-        <button class="pb w" type="button" id="sharebtn" style="cursor:pointer">Copy share link</button>
-        <small>Share link</small>
-        <code id="sharelink">datcollectors.org/dl</code>
-      </div>
+    <div class="kick" data-rv>Built by us</div>
+    <h2 class="h2" data-rv style="--d:80ms"><span>Built by us.</span><span>Used every day.</span></h2>
+    <p class="sub" data-rv style="--d:160ms">Apps on Google Play and websites we designed, built and keep running for our clients.</p>
+    <h3 class="sl" data-rv>Mobile apps</h3>
+    <div class="appgrid" data-stg>
+      <article class="appcard" data-rv>
+        <div class="ai">
+          <div class="top"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9M3 9h18M3 9v11h18V9M9 20v-6h6v6"/></svg></div><div><h3>Saye Katale</h3><div class="ver">Android · Google Play</div></div></div>
+          <p>Poultry marketplace that helps farmers and buyers trade faster at fair prices: broilers, layers, day-old chicks, feeds and equipment.</p>
+          <div class="tags"><span>Agriculture</span><span>Marketplace</span><span>Poultry</span></div>
+        </div>
+        <div class="ad">
+          <a class="pb y" href="https://play.google.com/store/apps/details?id=com.apo.sayekataleapp" target="_blank" rel="noopener">Get it on Google Play</a>
+          <a class="pb w" href="/download">Download APK directly</a><small>APK downloads from this site: <b id="dlc">--</b></small>
+        </div>
+      </article>
+      <article class="appcard" data-rv>
+        <div class="ai">
+          <div class="top"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L20 8H6.2"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg></div><div><h3>Traford Fresh</h3><div class="ver">Android · Google Play</div></div></div>
+          <p>Order fresh produce, meat, honey and groceries straight from Ugandan farms, delivered in Kampala and countrywide.</p>
+          <div class="tags"><span>E-commerce</span><span>Groceries</span><span>Delivery</span></div>
+        </div>
+        <div class="ad">
+          <a class="pb y" href="https://play.google.com/store/apps/details?id=com.farmersmarket.market" target="_blank" rel="noopener">Get it on Google Play</a>
+          
+        </div>
+      </article>
+    </div>
+    <h3 class="sl" data-rv>Websites</h3>
+    <div class="sites" data-stg>
+      <a class="site" href="https://agrankconsult.com/" target="_blank" rel="noopener" data-rv>
+        <div class="bw"><div class="bar"><i></i><i></i><i></i><span>agrankconsult.com</span></div><div class="shot s1"><b>AgRank Consult</b></div></div>
+        <div class="si"><h4>agrankconsult.com</h4><p>Environmental and social sustainability consultancy: ESIAs, safeguards, audits and MEAL across Sub-Saharan Africa.</p><span class="go">Visit site →</span></div>
+      </a><a class="site" href="https://trafordfresh.today/" target="_blank" rel="noopener" data-rv>
+        <div class="bw"><div class="bar"><i></i><i></i><i></i><span>trafordfresh.today</span></div><div class="shot s2"><b>Traford Fresh</b></div></div>
+        <div class="si"><h4>trafordfresh.today</h4><p>Online grocery shop for fresh produce from Ugandan smallholder farms, with delivery.</p><span class="go">Visit site →</span></div>
+      </a><a class="site" href="https://sayekatale.com/" target="_blank" rel="noopener" data-rv>
+        <div class="bw"><div class="bar"><i></i><i></i><i></i><span>sayekatale.com</span></div><div class="shot s3"><b>Saye Katale</b></div></div>
+        <div class="si"><h4>sayekatale.com</h4><p>Digital poultry marketplace with listings, market prices and access to agricultural financing.</p><span class="go">Visit site →</span></div>
+      </a>
     </div>
   </div>
 </section>
@@ -887,9 +944,6 @@ if(fine&&!reduce){
 
 /* ---------- apps + contact API (work when served from the live site) ---------- */
 fetch('/api/downloads/stats').then(r=>r.json()).then(d=>{if(d&&d.success)$('dlc').textContent=Number(d.downloads).toLocaleString('en-US')}).catch(()=>{$('dlc').textContent='—'});
-const shareURL=location.protocol.startsWith('http')&&!location.hostname.endsWith('claude.ai')?location.origin+'/dl':'https://datcollectors.org/dl';
-$('sharelink').textContent=shareURL.replace(/^https?:\/\//,'');
-$('sharebtn').addEventListener('click',async ev=>{try{await navigator.clipboard.writeText(shareURL);ev.currentTarget.textContent='Link copied'}catch(e){ev.currentTarget.textContent='Copy not allowed here'}});
 form.addEventListener('submit',()=>{const v=id=>$(id).value.trim();if(!v('c-name'))return;fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:v('c-name'),company:v('c-org'),service:v('c-svc'),message:v('c-msg')})}).catch(()=>{})});
 
 layout();fitHL();
